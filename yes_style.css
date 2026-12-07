@@ -46,6 +46,26 @@
     outline-offset: 2px;
 }
 
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: 20px;
+    padding: 8px 18px;
+    box-sizing: border-box;
+    border: 2px solid var(--btn-text);
+    border-radius: 999px;
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link:focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 3px;
+}
+
 body {
     display: flex;
     justify-content: center;

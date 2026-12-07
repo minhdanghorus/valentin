@@ -7,3 +7,4 @@ The code is its own document. 🦫
 - Add a photo strip of three pictures under the main question.
 - Add a heart favicon to both pages.
 - Change the YES page heading text to "Nice-desu!!".
+- Back link from the YES page to the start page.
