@@ -57,9 +57,16 @@ body {
     background-color: var(--bg);
 }
 
+.no-slot {
+    display: inline-block;
+}
+
 #noButton {
-    position: relative;
     transition: 0.5s;
+}
+
+#noButton.is-dodging {
+    position: fixed;
 }
 
 .header_text {
@@ -73,7 +80,6 @@ body {
 }
 
 .buttons {
-    position: relative;
     display: flex;
     flex-direction: row;
     justify-content: center;
