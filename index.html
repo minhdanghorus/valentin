@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Will you be my Valentine</title>
+        <title>Will you be my Valentine?</title>
         <script>
             (function () {
                 var theme;
@@ -57,10 +57,9 @@
         </script>
         <div class="container" id="top" tabindex="-1">
             <div>
-                <h1 class="header_text">Will you be my Valentine</h1>
+                <h1 class="header_text">Will you be my Valentine? 💕</h1>
                 <!-- <h1 class="header_text">Are you free tommorow?</h1> -->
             </div>
-            <p class="valentine_question">Would you like to be my Valentine?</p>
             <div class="gif_container">
                 <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDdtZ2JiZDR0a3lvMWF4OG8yc3p6Ymdvd3g2d245amdveDhyYmx6eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif" alt="Cute animated illustration">
             </div>
@@ -73,10 +72,12 @@
                     }
 
                     function moveButton() {
-                        var x = Math.random() * (window.innerWidth - document.getElementById('noButton').offsetWidth) - 100;
-                        var y = Math.random() * (window.innerHeight - document.getElementById('noButton').offsetHeight) - 60;
-                        document.getElementById('noButton').style.left = `${x}px`;
-                        document.getElementById('noButton').style.top = `${y}px`;
+                        var btn = document.getElementById('noButton');
+                        btn.classList.add('is-dodging');
+                        var x = Math.random() * Math.max(0, window.innerWidth - btn.offsetWidth);
+                        var y = Math.random() * Math.max(0, window.innerHeight - btn.offsetHeight);
+                        btn.style.left = `${x}px`;
+                        btn.style.top = `${y}px`;
                     }
                 </script>
             </div>
