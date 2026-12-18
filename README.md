@@ -2,6 +2,7 @@ The code is its own document. 🦫
 
 ## Changelog
 
+- Replace the two sample photos on the main page with "Would you like to be my Valentine?".
 - Remove the first sample photo from the main page.
 - Add “Made with love ❤️” to the main page footer.
 - Add a back-to-top button on the main page.
